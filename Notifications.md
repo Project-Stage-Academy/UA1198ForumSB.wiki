@@ -14,7 +14,7 @@ Classes inherited from `BaseWSMessageBuilder` can be used to build `ws message` 
 `NotificationManager` uses sub-classes of `BaseWSMessageBuilder` to build a message and send it to receivers.
 
 ## How we can determine if users want to receive such notification types
-In our case, both initiators and startups can initiate notification. Each namespace has its own notification types which can be initiated. So, to check if it's allowed to send this notification, we perform necessary checks in `_create_receivers_namespaces` method.
+In our case, both `investors` and `startups` can initiate notification. Each namespace has its own notification types which can be initiated. So, to check if it's allowed to send this notification, we perform necessary checks in `_create_receivers_namespaces` method.
 ```Python
 class ProfileUpdateNotificationManager(StartupNotificationManager):
     NOTIFICATION_TYPE = "profile_update"
