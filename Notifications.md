@@ -34,3 +34,4 @@ graph TD;
     StartupNotificationManager-->Test1NotificationManager;
     InvestorNotificationManager-->Test2NotificationManager;
 ```
+Here is a schema of notification manager class hierarchy.
