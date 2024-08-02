@@ -23,3 +23,14 @@ class ProfileUpdateNotificationManager(StartupNotificationManager):
 Inside the `_create_receivers_namespaces` method, all needed checks will be performed using `NOTIFICATION_TYPE` field, if the user wants to receive notifications of `profile_update` type he will be added as a receiver.
 
 In conclusion, to send different types of notifications you can create a new notification manager inherited from `StartupNotificationManager` or `InvestorNotificationManager` specifying `NOTIFICATION_TYPE` field. Sub-classes of `BaseWSMessageBuilder` are used for building and sending to groups. Notification managers are aimed to identify which group should be sent such ws message.
+
+
+
+```mermaid
+graph TD;
+    NotificationManager-->StartupNotificationManager;
+    NotificationManager-->InvestorNotificationManager;
+    StartupNotificationManager-->ProfileUpdateNotificationManager;
+    StartupNotificationManager-->Test1NotificationManager;
+    InvestorNotificationManager-->Test2NotificationManager;
+```
